@@ -1,0 +1,100 @@
+/* Bridge Material Theme Builder (.light) tokens to Bootstrap 5.2.3 */
+.light {
+  --bs-primary: var(--md-sys-color-primary);
+  --bs-secondary: var(--md-sys-color-secondary);
+  --bs-body-bg: var(--md-sys-color-background);
+  --bs-body-color: var(--md-sys-color-on-background);
+  --bs-border-color: var(--md-sys-color-outline-variant);
+
+  background-color: var(--md-sys-color-background) !important;
+  color: var(--md-sys-color-on-background);
+}
+
+/* Navbar */
+.navbar.bg-dark {
+  background-color: var(--md-sys-color-primary) !important;
+}
+
+.navbar-brand,
+.navbar .btn-outline-light {
+  color: var(--md-sys-color-on-primary) !important;
+  border-color: var(--md-sys-color-on-primary);
+}
+
+/* Cards & Headers */
+.card {
+  background-color: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-on-surface);
+  border-color: var(--md-sys-color-outline-variant);
+}
+
+.card-header.bg-white {
+  background-color: var(--md-sys-color-surface-container) !important;
+  color: var(--md-sys-color-on-surface);
+  border-bottom-color: var(--md-sys-color-outline-variant);
+}
+
+/* Primary Buttons */
+.btn-primary {
+  background-color: var(--md-sys-color-primary);
+  border-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--md-sys-color-primary-container);
+  border-color: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+/* Secondary & Tertiary Accents */
+.btn-success {
+  background-color: var(--md-sys-color-tertiary);
+  border-color: var(--md-sys-color-tertiary);
+  color: var(--md-sys-color-on-tertiary);
+}
+
+.btn-success:hover,
+.btn-success:focus {
+  background-color: var(--md-sys-color-tertiary-container);
+  border-color: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container);
+}
+
+/* Badges */
+.badge.text-bg-primary {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.badge.text-bg-success {
+  background-color: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+}
+
+/* Form Inputs & Tables */
+.form-control,
+.form-select {
+  background-color: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface);
+  border-color: var(--md-sys-color-outline);
+}
+
+.table {
+  color: var(--md-sys-color-on-surface);
+}
+
+.table-light {
+  --bs-table-bg: var(--md-sys-color-surface-container);
+  --bs-table-color: var(--md-sys-color-on-surface);
+}
+
+.pb-hero-court {
+    background-image:
+        linear-gradient(rgba(30, 52, 84, 0.78), rgba(24, 42, 68, 0.85)),
+        url('https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

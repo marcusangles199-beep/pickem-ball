@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Pick'em Ball</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/light.css" rel="stylesheet">
+    <link href="css/theme.css" rel="stylesheet">
+    <style>
+        .ph-hero {
+            background-color: var(--md-sys-color-primary);
+            color: var(--md-sys-color-on-primary);
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+
+        .ph-hero-action {
+            background-color: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            color: var(--md-sys-color-on-primary);
+        }
+
+        .ph-hero-action:hover,
+        .ph-hero-action:focus {
+            background-color: rgba(255, 255, 255, 0.22);
+            border-color: var(--md-sys-color-on-primary);
+            color: var(--md-sys-color-on-primary);
+        }
+
+        .ph-callout-strip {
+            background-color: var(--md-sys-color-primary-container);
+            color: var(--md-sys-color-on-primary-container);
+            border: 1px solid var(--md-sys-color-outline-variant);
+        }
+    </style>
+</head>
+<body class="light d-flex flex-column min-vh-100 pb-hero-court text-white">
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar navbar-dark" style="background-color: rgba(15, 23, 42, 0.45); backdrop-filter: blur(6px);">
+        <div class="container">
+            <span class="navbar-brand fw-bold">Pick'em Ball</span>
+            <a href="login.php" class="btn btn-outline-light btn-sm">Login</a>
+        </div>
+    </nav>
+
+    <!-- Centered Hero Content -->
+    <div class="container my-auto py-5 text-center">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <h1 class="display-5 fw-bold mb-2">Your court is waiting.</h1>
+                <p class="text-white-50 mb-4">
+                    Book courts, join open plays, or register your venue on Pick'em Ball.
+                </p>
+
+                <div class="d-grid gap-3 mb-4">
+                    <a href="register.php" class="btn btn-outline-light btn-lg py-3"
+                       style="background-color: rgba(255, 255, 255, 0.12); backdrop-filter: blur(4px);">
+                        Register as Player
+                    </a>
+                    <a href="venue_register.php" class="btn btn-outline-light btn-lg py-3"
+                       style="background-color: rgba(255, 255, 255, 0.12); backdrop-filter: blur(4px);">
+                        Venue Registration
+                    </a>
+                </div>
+
+                <div class="card text-start text-dark shadow-sm border-0" style="background-color: #dce4f5;">
+                    <div class="card-body d-flex justify-content-between align-items-center p-3">
+                        <div>
+                            <div class="fw-bold small">Already have an account?</div>
+                            <div class="text-muted small">Sign in to check your bookings, open plays, or venue schedule.</div>
+                        </div>
+                        <a href="login.php" class="btn btn-primary btn-sm px-3">Login</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
